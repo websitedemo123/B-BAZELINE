@@ -23,7 +23,7 @@ const SLIDES: Array<{
       '260 GSM breathable cotton twill cut for effortless layering across six signature tones. Buy any 2+ and save Tk 200 automatically.',
     ctaLabel: 'Shop Shirts & Overshirts',
     targetView: 'Shirts',
-    image: '/src/assets/images/hero_bazeline_editorial_1796713060572.jpg',
+    image: 'assets/images/hero_bazeline_editorial_1796713060572.jpg',
   },
   {
     id: 'heritage-panjabi',
@@ -33,7 +33,7 @@ const SLIDES: Array<{
       'Egyptian-grade tonal jacquard and handloom-inspired slub weaves tailored with clean mandarin collars.',
     ctaLabel: 'Explore Panjabi & Katua',
     targetView: 'Panjabi',
-    image: '/src/assets/images/product_panjabi_jacquard_1796713060359.jpg',
+    image: 'assets/images/product_panjabi_jacquard_1796713060359.jpg',
   },
   {
     id: 'core-trousers',
@@ -43,7 +43,7 @@ const SLIDES: Array<{
       'Sharp office-ready silhouettes engineered with comfort-stretch waistbands and wrinkle-resistant drape.',
     ctaLabel: 'Shop SALE!',
     targetView: 'SALE',
-    image: '/src/assets/images/product_trouser_flex_1796713059565.jpg',
+    image: 'assets/images/product_trouser_flex_1796713059565.jpg',
   },
 ];
 
