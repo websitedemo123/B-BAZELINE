@@ -15,25 +15,25 @@ const CATEGORY_TILES: Array<{
     view: 'Shirts',
     title: 'Shirts & Overshirts',
     countLabel: '12 Styles',
-    image: '/src/assets/images/model_overshirt_navy_1796713772294.jpg',
+    image: 'assets/images/model_overshirt_navy_1796713772294.jpg',
   },
   {
     view: 'Pants',
     title: 'Pants & Chinos',
     countLabel: '3 Styles',
-    image: '/src/assets/images/model_chino_pants_1796713772355.jpg',
+    image: 'assets/images/model_chino_pants_1796713772355.jpg',
   },
   {
     view: 'Katua',
     title: 'Slub & Seersucker Katua',
     countLabel: '3 Styles',
-    image: '/src/assets/images/model_katua_oatmeal_1796713773960.jpg',
+    image: 'assets/images/model_katua_oatmeal_1796713773960.jpg',
   },
   {
     view: 'Panjabi',
     title: 'Festive Panjabi',
     countLabel: '2 Styles',
-    image: '/src/assets/images/product_panjabi_jacquard_1796713060359.jpg',
+    image: 'assets/images/product_panjabi_jacquard_1796713060359.jpg',
   },
 ];
 
