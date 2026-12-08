@@ -13,14 +13,14 @@ const LOOKS = [
     id: 'look-1',
     title: 'Everyday Urban Layer',
     description: 'Jet Black Double-Pocket Overshirt paired with Sand Khaki Stretch Chinos.',
-    heroImage: '/src/assets/images/model_overshirt_black_1796713770373.jpg',
+    heroImage: 'assets/images/model_overshirt_black_1796713770373.jpg',
     productIds: ['radiant-jet-black', 'bl-pt-chino'],
   },
   {
     id: 'look-2',
     title: 'Smart Heritage Pairing',
     description: 'Oatmeal Slub Mandarin Katua paired with Semi-Formal Charcoal Flex Trousers.',
-    heroImage: '/src/assets/images/model_katua_oatmeal_1796713773960.jpg',
+    heroImage: 'assets/images/model_katua_oatmeal_1796713773960.jpg',
     productIds: ['bl-katua-slub', 'bl-pt-flex'],
   },
 ];
